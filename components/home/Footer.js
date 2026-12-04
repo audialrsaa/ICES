@@ -42,7 +42,7 @@ export default function Footer() {
           <div>
             <h3>Venue Location</h3>
             <p>
-              Hybrid
+              Online
             </p>
           </div>
         </div>

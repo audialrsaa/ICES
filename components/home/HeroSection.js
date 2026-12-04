@@ -61,7 +61,7 @@ export default function HeroSection() {
           {" "}
           <span>|</span>
           {" "}
-          Hybrid
+          Online
           {" "}
           <span>|</span>
           {" "}

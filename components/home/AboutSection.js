@@ -117,7 +117,7 @@ export default function AboutSection() {
                 <span>
                   January 27<sup>th</sup>, 2027
                 </span>
-                <span>Hybrid</span>
+                <span>Online</span>
                 <span>Registration &amp; Payment</span>
               </div>
             </div>

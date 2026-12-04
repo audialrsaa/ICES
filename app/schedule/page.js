@@ -19,7 +19,7 @@ const keyInfo = [
   },
   {
     title: "Venue",
-    detail: "Hybrid",
+    detail: "Online",
     icon: "location",
   },
   {
