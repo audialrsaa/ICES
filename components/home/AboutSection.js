@@ -6,7 +6,7 @@ import { homepageAssets } from "./assets";
 
 const highlights = [
   "Multidisciplinary academic tracks covering EdTech, Economics, and Social Innovation.",
-  "Keynotes from internationally acclaimed speakers and industry experts.",
+  "Insights from internationally acclaimed speakers and industry experts.",
   "Opportunities for publication in high-impact indexed proceedings.",
 ];
 

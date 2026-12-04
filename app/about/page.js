@@ -62,12 +62,6 @@ const leaders = [
     role: "Rector of Universitas LIA",
     image: homepageAssets.speakers.openingSpeech || "/image/yulidhar.png",
   },
-  {
-    name: "Prof. Ilza Mayuni, M.A.",
-    badge: "KEYNOTE SPEAKER",
-    role: "Chairperson of the Board of Management, Yayasan LIA",
-    image: homepageAssets.speakers.keynote || "/image/ilza.png",
-  },
 ];
 
 export default function AboutPage() {

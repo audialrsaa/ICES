@@ -607,107 +607,13 @@ a {
   padding-bottom: 88px;
 }
 
-.speakers-section > .content-width > .section-heading h2 {
-  font-size: 28px;
-}
-
 .speakers-section .section-description {
   max-width: 490px;
   font-size: 16px;
 }
 
-.featured-speakers {
-  display: grid;
-  grid-template-columns: repeat(2, 290px);
-  justify-content: center;
-  gap: 28px;
-  margin-top: 42px;
-}
-
-.featured-card {
-  overflow: hidden;
-  padding: 12px;
-  border: 1px solid var(--line);
-  border-radius: 8px;
-  background: #fff;
-  box-shadow: 0 8px 20px rgba(26, 53, 91, 0.08);
-}
-
-.portrait-placeholder {
-  position: relative;
-  min-height: 215px;
-  display: grid;
-  align-content: center;
-  justify-items: center;
-  gap: 5px;
-  overflow: hidden;
-  color: #fff;
-  background:
-    radial-gradient(ellipse at 50% 35%, rgba(245, 225, 203, 0.9) 0 17%, transparent 18%),
-    radial-gradient(ellipse at 50% 95%, rgba(34, 52, 73, 0.95) 0 40%, transparent 41%),
-    #a75a4c;
-}
-
-.portrait-placeholder.has-photo {
-  background: #e7edf5;
-}
-
-.portrait-placeholder img {
-  object-fit: cover;
-}
-
-.portrait-placeholder > span {
-  margin-top: 108px;
-  color: rgba(255, 255, 255, 0.95);
-  font-size: 19px;
-  font-weight: 800;
-  letter-spacing: 0.08em;
-  text-shadow: 0 1px 5px rgba(0, 0, 0, 0.4);
-}
-
-.portrait-placeholder > small {
-  padding: 1px 6px;
-  border-radius: 3px;
-  color: rgba(255, 255, 255, 0.85);
-  background: rgba(18, 30, 48, 0.25);
-  font-size: 9px;
-}
-
-.portrait-teal {
-  background:
-    radial-gradient(ellipse at 50% 35%, rgba(230, 190, 155, 0.95) 0 17%, transparent 18%),
-    radial-gradient(ellipse at 50% 95%, rgba(22, 52, 73, 0.98) 0 40%, transparent 41%),
-    #d7d3c8;
-}
-
-.speaker-card-copy {
-  padding: 15px 9px 7px;
-}
-
-.speaker-role {
-  margin: 0 0 4px;
-  color: var(--blue);
-  font-size: 15px;
-  font-weight: 800;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-
-.speaker-card-copy h3 {
-  margin: 0 0 3px;
-  color: #14213a;
-  font-size: 24px;
-  line-height: 1.25;
-}
-
-.speaker-card-copy > p:last-child {
-  margin: 0;
-  color: #77869b;
-  font-size: 18px;
-}
-
 .invited-heading {
-  margin-top: 92px;
+  margin-top: 0;
 }
 
 .invited-heading .section-heading h2 {
@@ -730,47 +636,6 @@ a {
   background: #fff;
   box-shadow: 0 8px 20px rgba(26, 53, 91, 0.06);
   text-align: center;
-}
-
-.invited-card .portrait-placeholder {
-  width: 108px;
-  min-height: 108px;
-  margin: 0 auto 18px;
-}
-
-.portrait-placeholder.circular {
-  border: 3px solid #eef2f5;
-  border-radius: 50%;
-}
-
-.portrait-placeholder.circular > span {
-  margin-top: 26px;
-  font-size: 16px;
-}
-
-.portrait-placeholder.circular > small {
-  font-size: 6px;
-}
-
-.portrait-sage {
-  background:
-    radial-gradient(ellipse at 50% 35%, #c9ab91 0 23%, transparent 24%),
-    radial-gradient(ellipse at 50% 96%, #66736b 0 45%, transparent 46%),
-    #d5d9d4;
-}
-
-.portrait-peach {
-  background:
-    radial-gradient(ellipse at 50% 35%, #efc29c 0 23%, transparent 24%),
-    radial-gradient(ellipse at 50% 96%, #252d35 0 45%, transparent 46%),
-    #c56e3e;
-}
-
-.portrait-gold {
-  background:
-    radial-gradient(ellipse at 50% 35%, #c9916b 0 23%, transparent 24%),
-    radial-gradient(ellipse at 50% 96%, #333b48 0 45%, transparent 46%),
-    #f0b857;
 }
 
 .invited-card h3 {
@@ -1542,26 +1407,12 @@ a {
     margin-top: 14px;
   }
 
-  .featured-speakers,
   .invited-speakers {
     grid-template-columns: minmax(0, 310px);
     gap: 18px;
     margin-top: 30px;
   }
 
-  .featured-card {
-    padding: 10px;
-  }
-
-  .featured-card .portrait-placeholder {
-    min-height: 230px;
-  }
-
-  .invited-heading {
-    margin-top: 66px;
-  }
-
-  .speakers-section > .content-width > .section-heading h2,
   .invited-heading .section-heading h2,
   .dates-section .section-heading h2,
   .registration-section .section-heading h2 {

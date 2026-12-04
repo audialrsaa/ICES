@@ -7,7 +7,6 @@ export const homepageAssets = {
   about: publicImage("about.jpeg"),
   speakers: {
     openingSpeech: publicImage("yulidhar.png"),
-    keynote: publicImage("ilza.png"),
     dayangAffizah: publicImage("dayang.png"),
     supaphornAkkapin: publicImage("supaphorn.png"),
     rahmatBudiarto: publicImage("rahmat.png"),

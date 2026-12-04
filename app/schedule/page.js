@@ -111,12 +111,6 @@ const importantDates = [
 //     location: "Main Auditorium",
 //   },
 //   {
-//     time: "10:00 AM - 11:30 AM",
-//     session: "Keynote Speech: Sustainable Tech Innovations",
-//     speaker: "Prof. Marcus Vance (MIT)",
-//     location: "Main Auditorium",
-//   },
-//   {
 //     time: "11:30 AM - 01:00 PM",
 //     session: "Parallel Sessions: Track A (Energy) & Track B (IT)",
 //     speaker: "Session Chairs & Presenters",

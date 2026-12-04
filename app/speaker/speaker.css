@@ -149,16 +149,16 @@
 }
 
 /* =========================
-   OPENING & KEYNOTE SECTION
+   OPENING SPEAKER SECTION
 ========================= */
 
-.speaker-keynote-section {
+.speaker-opening-section {
   padding: 64px 24px 80px;
   background: #f8fafc;
   border-top: 1px solid var(--line, #e2e8f1);
 }
 
-.keynote-cards-list {
+.opening-cards-list {
   display: flex;
   flex-direction: column;
   gap: 28px;
@@ -166,7 +166,7 @@
   margin-inline: auto;
 }
 
-.keynote-card {
+.opening-card {
   display: flex;
   background: #fff;
   border: 1px solid var(--line, #e2e8f1);
@@ -176,12 +176,12 @@
   transition: transform 180ms ease, box-shadow 180ms ease;
 }
 
-.keynote-card:hover {
+.opening-card:hover {
   transform: translateY(-3px);
   box-shadow: 0 14px 32px rgba(21, 55, 117, 0.09);
 }
 
-.keynote-photo-wrapper {
+.opening-photo-wrapper {
   position: relative;
   width: 270px;
   min-height: 250px;
@@ -191,7 +191,7 @@
   display: flex;
 }
 
-.keynote-photo-img {
+.opening-photo-img {
   width: 100%;
   height: 100%;
   min-height: 250px;
@@ -200,7 +200,7 @@
   display: block;
 }
 
-.keynote-card-body {
+.opening-card-body {
   padding: 32px;
   display: flex;
   flex-direction: column;
@@ -222,7 +222,7 @@
   margin-bottom: 14px;
 }
 
-.keynote-card-name {
+.opening-card-name {
   font-size: 21px;
   font-weight: 800;
   color: var(--ink, #153775);
@@ -230,7 +230,7 @@
   line-height: 1.4;
 }
 
-.keynote-card-affiliation {
+.opening-card-affiliation {
   font-size: 14px;
   font-weight: 600;
   color: #64748b;
@@ -238,7 +238,7 @@
   line-height: 1.6;
 }
 
-.keynote-card-bio {
+.opening-card-bio {
   font-size: 14.5px;
   line-height: 1.8;
   color: #546682;
@@ -443,11 +443,11 @@
 ========================= */
 
 @media (max-width: 1024px) {
-  .keynote-photo-wrapper {
+  .opening-photo-wrapper {
     width: 240px;
   }
 
-  .keynote-card-body {
+  .opening-card-body {
     padding: 26px;
   }
 
@@ -474,7 +474,7 @@
   }
 
   .speaker-intro-section,
-  .speaker-keynote-section,
+  .speaker-opening-section,
   .speaker-invited-section,
   .speaker-cta-section {
     padding: 52px 20px;
@@ -488,26 +488,26 @@
     font-size: 14.5px;
   }
 
-  /* Keynote cards */
-  .keynote-card {
+  /* Opening speaker card */
+  .opening-card {
     flex-direction: column;
   }
 
-  .keynote-photo-wrapper {
+  .opening-photo-wrapper {
     width: 100%;
     height: 280px;
     min-height: unset;
   }
 
-  .keynote-photo-img {
+  .opening-photo-img {
     min-height: unset;
   }
 
-  .keynote-card-body {
+  .opening-card-body {
     padding: 24px;
   }
 
-  .keynote-card-name {
+  .opening-card-name {
     font-size: 19px;
   }
 
@@ -561,16 +561,16 @@
     font-size: 26px;
   }
 
-  .keynote-photo-wrapper {
+  .opening-photo-wrapper {
     height: 240px;
   }
 
-  .keynote-card-body,
+  .opening-card-body,
   .invited-card-body {
     padding: 20px;
   }
 
-  .keynote-card-name {
+  .opening-card-name {
     font-size: 18px;
   }
 

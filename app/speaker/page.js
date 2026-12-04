@@ -9,23 +9,16 @@ import "./speaker.css";
 export const metadata = {
   title: "Conference Speakers | IC2EST 2027",
   description:
-    "Meet the distinguished academic leaders, keynote speakers, and invited scholars headlining the 2nd IC2EST 2027.",
+    "Meet the distinguished academic leaders and invited scholars headlining the 2nd IC2EST 2027.",
 };
 
-const keynoteSpeakers = [
+const openingSpeakers = [
   {
     name: "Dr. Siti Yulidhar Harunasari, M.Pd.",
     badge: "OPENING SPEECH",
     affiliation: "Rector of Universitas LIA",
     bio: "As the Rector of Universitas LIA, Dr. Siti Yulidhar Harunasari is dedicated to pioneering innovative academic curricula that integrate language mastery with technical proficiency, empowering the next generation of global multidisciplinary researchers.",
     image: homepageAssets.speakers.openingSpeech || "/image/yulidhar.png",
-  },
-  {
-    name: "Prof. Ilza Mayuni, M.A.",
-    badge: "KEYNOTE SPEAKER",
-    affiliation: "Yayasan LIA",
-    bio: "Prof. Ilza Mayuni is an eminent professor in linguistics and education at Yayasan LIA. Her keynote will focus on breaking disciplinary boundaries, facilitating global research collaboration, and translating academic findings into impactful community developments.",
-    image: homepageAssets.speakers.keynote || "/image/ilza.png",
   },
 ];
 
@@ -62,7 +55,7 @@ export default function SpeakerPage() {
             <h1 className="speaker-hero-title">Conference Speakers</h1>
 
             <p className="speaker-hero-subtitle">
-              Meet Our Distinguished Scholars and International Keynote Speakers
+              Meet Our Distinguished Scholars and Invited Speakers
             </p>
 
             <nav className="speaker-breadcrumb" aria-label="Breadcrumb">
@@ -92,58 +85,8 @@ export default function SpeakerPage() {
           </div>
         </section>
 
-        {/* Opening & Keynote Speakers */}
-        <section className="speaker-keynote-section">
-          <div className="content-width">
-            <div className="speaker-section-header">
-              <h2 className="speaker-section-heading">
-                Opening &amp; Keynote Speakers
-              </h2>
-
-              <span className="gold-accent-bar centered" aria-hidden="true" />
-
-              <p className="speaker-section-sub">
-                Distinguished academic leaders who will officially open and lead
-                the intellectual discussions at IC2EST 2027.
-              </p>
-            </div>
-
-            <div className="keynote-cards-list">
-              {keynoteSpeakers.map((speaker) => (
-                <article className="keynote-card" key={speaker.name}>
-                  <div className="keynote-photo-wrapper">
-                    <Image
-                      src={speaker.image}
-                      alt={`Portrait of ${speaker.name}`}
-                      width={300}
-                      height={280}
-                      className="keynote-photo-img"
-                      style={{
-                        width: "100%",
-                        height: "100%",
-                        objectFit: "cover",
-                      }}
-                    />
-                  </div>
-
-                  <div className="keynote-card-body">
-                    <span className="speaker-badge-gold">
-                      {speaker.badge}
-                    </span>
-
-                    <h3 className="keynote-card-name">{speaker.name}</h3>
-
-                    <p className="keynote-card-affiliation">
-                      {speaker.affiliation}
-                    </p>
-
-                    <p className="keynote-card-bio">{speaker.bio}</p>
-                  </div>
-                </article>
-              ))}
-            </div>
-          </div>
-        </section>
+        {/* Opening Speaker */}
+        
 
         {/* Invited Speakers */}
         <section className="speaker-invited-section">
