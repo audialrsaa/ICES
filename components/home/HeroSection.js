@@ -71,9 +71,7 @@ export default function HeroSection() {
         <div className="hero-actions">
           <a
             className="button button-gold"
-            href="https://s.id/IC2EST2027"
-            target="_blank"
-            rel="noopener noreferrer"
+            href="/registration"
           >
             Register &amp; Submit Paper
           </a>

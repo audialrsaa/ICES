@@ -162,7 +162,7 @@ export default function SpeakerPage() {
 
               <Link
                 className="speaker-cta-button"
-                href="https://s.id/IC2EST2027"
+                href="/registration"
               >
                 Register &amp; Submit Paper
               </Link>

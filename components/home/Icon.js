@@ -35,6 +35,11 @@ const iconPaths = {
       <path d="M6 3h9l4 4v14H6zM15 3v5h5M9 12h7m-7 4h7m-7 3h5" />
     </>
   ),
+  bookOpen: (
+    <>
+      <path d="M12 7v14m0-14C9.5 4.5 5.5 4 2.5 5v13c3-.5 7-.5 9.5 3m0-14c2.5-2.5 6.5-3 9.5-2v13c-3-.5-7-.5-9.5 3" />
+    </>
+  ),
   people: (
     <>
       <circle cx="9" cy="8" r="3" />
