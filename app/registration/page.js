@@ -11,12 +11,12 @@ const registrationLinks = [
   },
   {
     label: "Presenter",
-    href: "https://docs.google.com/forms/d/e/1FAIpQLScDmt5klHI7-7pRl5yG7sGf-CiSOCTI1XFJP8TQRe6IKwLsA/viewform",
+    href: "https://docs.google.com/forms/d/e/1FAIpQLScDmt5kllHl7-7pRl5yG7sGf-CiSOCTI1XFJP8TQRe6lKwLsA/viewform",
     icon: "paper",
   },
   {
     label: "Participant",
-    href: "https://docs.google.com/forms/d/e/1FAIpQLScWDyDFHxueDFHxueFDoRbnYKXXrvmZogfCLI_HdaedcKuuECWtmAw/viewform?usp=dialog",
+    href: "https://docs.google.com/forms/d/e/1FAIpQLScWDyDFHxueFDoRbnYXKXxrvmZogfCLI_HdaedcKuuECWtmAw/viewform",
     icon: "people",
   },
 ];
