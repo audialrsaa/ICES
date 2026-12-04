@@ -34,7 +34,12 @@ export default function CallToActionSection() {
               </span>
               <h3>{item.title}</h3>
               <p>{item.description}</p>
-              <a className="button button-small" href="/registration">
+              <a
+                className="button button-small"
+                href="/registration"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 {item.action}
               </a>
             </article>

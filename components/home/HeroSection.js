@@ -72,6 +72,8 @@ export default function HeroSection() {
           <a
             className="button button-gold"
             href="/registration"
+            target="_blank"
+            rel="noopener noreferrer"
           >
             Register &amp; Submit Paper
           </a>

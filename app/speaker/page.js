@@ -163,6 +163,8 @@ export default function SpeakerPage() {
               <Link
                 className="speaker-cta-button"
                 href="/registration"
+                target="_blank"
+                rel="noopener noreferrer"
               >
                 Register &amp; Submit Paper
               </Link>

@@ -82,7 +82,12 @@ export default function ConferenceDetailsSection() {
                     <li key={benefit}>{benefit}</li>
                   ))}
                 </ul>
-                <a className="button fee-button" href="/registration">
+                <a
+                  className="button fee-button"
+                  href="/registration"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
                   {plan.action}
                 </a>
               </article>

@@ -235,7 +235,12 @@ export default function AboutPage() {
               around the world to exchange knowledge, present innovative
               research, and build meaningful academic collaborations.
             </p>
-            <Link className="about-cta-button" href="/registration">
+            <Link
+              className="about-cta-button"
+              href="/registration"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               Register Now
             </Link>
           </div>
